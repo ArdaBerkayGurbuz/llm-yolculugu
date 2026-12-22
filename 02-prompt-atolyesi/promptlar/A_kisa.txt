@@ -1,0 +1,3 @@
+Bu haber başlığının kategorisi ne: ekonomi, siyaset, spor, teknoloji, sağlık, kültür-sanat, eğitim, dünya, bilim?
+
+Başlık: {baslik}

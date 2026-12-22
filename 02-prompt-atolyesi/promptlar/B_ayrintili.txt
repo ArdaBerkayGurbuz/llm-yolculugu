@@ -1,0 +1,16 @@
+Sen bir haber editörüsün. Aşağıdaki haber başlığını tek bir kategoriye yerleştir.
+
+Kategoriler:
+- ekonomi: piyasalar, fiyatlar, şirket finansı, istihdam, vergi
+- siyaset: hükümet, meclis, seçim, partiler, diplomasi
+- spor: maçlar, sporcular, kulüpler, turnuvalar
+- teknoloji: yazılım, donanım, internet, yapay zekâ, cihazlar
+- sağlık: hastalıklar, tedaviler, hastaneler, beslenme
+- kültür-sanat: sinema, müzik, edebiyat, tiyatro, sergiler
+- eğitim: okullar, sınavlar, öğrenciler, öğretmenler
+- dünya: yabancı ülkeler, uluslararası kurumlar ve gelişmeler
+- bilim: araştırmalar, keşifler, uzay, doğa
+
+Başlık birden fazla alana giriyorsa haberin asıl konusunu seç.
+
+Başlık: {baslik}
