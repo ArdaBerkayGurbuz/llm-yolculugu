@@ -21,6 +21,8 @@ PowerShell:
     python calistir.py --sicaklik 0         # temperature deneyi
     python calistir.py --ozet               # sonuclar.csv özet tablosu
 
+Alternatif: klasöre `GEMINI_API_KEY=anahtarin` satırı olan bir `.env` dosyası koyun (gitignore'da).
+
 macOS / Linux: `export GEMINI_API_KEY="anahtarin"` ve `python3` ile aynı komutlar.
 
 `sonuclar.csv` her çalıştırmada güncellenir: aynı model + sıcaklık + prompt için eski satırlar

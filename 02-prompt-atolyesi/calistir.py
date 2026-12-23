@@ -109,7 +109,13 @@ def main():
         return ozet_yazdir()
 
     test = test_setini_oku()
-    anahtar = os.environ.get("GEMINI_API_KEY") or sys.exit("GEMINI_API_KEY tanımlı değil.")
+    env = KLASOR / ".env"  # isteğe bağlı: GEMINI_API_KEY=... satırı (gitignore'da)
+    if env.exists():
+        for satir in env.read_text(encoding="utf-8-sig").splitlines():
+            if "=" in satir and not satir.lstrip().startswith("#"):
+                k, v = satir.split("=", 1)
+                os.environ.setdefault(k.strip(), v.strip().strip('"'))
+    anahtar = os.environ.get("GEMINI_API_KEY") or sys.exit("GEMINI_API_KEY tanımlı değil (ortam değişkeni ya da .env).")
     promptlar = {p.stem: p.read_text(encoding="utf-8") for p in sorted((KLASOR / "promptlar").glob("*.txt"))}
     if a.prompt:
         bilinmeyen = set(a.prompt) - set(promptlar)
@@ -155,6 +161,7 @@ def main():
 
 
 if __name__ == "__main__":
-    if hasattr(sys.stdout, "reconfigure"):
-        sys.stdout.reconfigure(encoding="utf-8")
+    for akis in (sys.stdout, sys.stderr):
+        if hasattr(akis, "reconfigure"):
+            akis.reconfigure(encoding="utf-8")
     main()
