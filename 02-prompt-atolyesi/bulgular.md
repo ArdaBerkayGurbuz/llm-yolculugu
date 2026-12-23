@@ -8,7 +8,7 @@
 |---|---|---|---|
 | A_kisa | başlangıç | 7 | 0 |
 | B_ayrintili | A + rol ve kategori tanımları | 9 | 10 |
-| C_ornekli | B + 5 örnek | | |
+| C_ornekli | B + 5 örnek | 10 | 0 |
 | D_format | B + çıktı formatı | | |
 
 - **Doğru:** Modelin cevabında yalnızca doğru kategori adı geçiyor.
@@ -29,3 +29,10 @@
 **2. Neden aynı anda tek değişiklik yapıyoruz?**
 
 **3. 10 örnek bir sonuç için yeterli mi, neden?**
+
+## Notlar
+
+**1. A_kisa doğru sayısı 7 iken B_ayrintili da 9 a çıktı bu +2 puan kaynağı modelin tek ve net bir cevap vermesinden kaynaklı oluştu(daha çok bilmesinden kaynaklı değil).**
+
+**2.
+

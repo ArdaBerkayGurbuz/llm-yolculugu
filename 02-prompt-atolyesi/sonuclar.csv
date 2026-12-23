@@ -21,3 +21,15 @@ gemini-3.5-flash-lite,,1,A_kisa,8,Avrupa liderleri iklim zirvesinde bir araya ge
 İklim krizi bir çevre ve bilim konusu gibi görünse de, liderlerin zirvede bir araya gelmesi diplomatik ve siyasi bir gelişme olduğu için **siyaset** kategorisine girer."
 gemini-3.5-flash-lite,,1,A_kisa,9,Milli voleybol takımı Avrupa şampiyonasında finale yükseldi,spor,spor,1,0,Bu haber başlığının kategorisi: **Spor**
 gemini-3.5-flash-lite,,1,A_kisa,10,Yeni keşfedilen ötegezegen bilim dünyasını heyecanlandırdı,bilim,belirsiz,0,0,"Bu haber başlığının kategorisi: **Bilim** (veya **Teknoloji** de olabilir, ancak ""bilim dünyası"" ve ""ötegezegen"" vurgusundan ötürü en uygun kategori **Bilim**dir)."
+gemini-3.5-flash-lite,,1,C_ornekli,1,Dolar güne yükselişle başladı,ekonomi,ekonomi,1,0,Kategori: ekonomi
+gemini-3.5-flash-lite,,1,C_ornekli,2,Milli Basketbol takımımız 10 fark ile yenildi,spor,spor,1,0,Kategori: spor
+gemini-3.5-flash-lite,,1,C_ornekli,3,Nvidia hissesinde bugün artıs gözlemlendi,ekonomi,ekonomi,1,0,Kategori: ekonomi
+gemini-3.5-flash-lite,,1,C_ornekli,4,Uzmanlardan kış aylarında bağışıklık uyarısı,saglik,saglik,1,0,"Verdiğiniz kategori listesine göre son örneğin kategorisi:
+
+Kategori: sağlık"
+gemini-3.5-flash-lite,,1,C_ornekli,5,İstanbul Film Festivali için geri sayım başladı,kultur-sanat,kultur-sanat,1,0,Kategori: kültür-sanat
+gemini-3.5-flash-lite,,1,C_ornekli,6,Apple artık yeni kulaklık üretmeye başladı,teknoloji,teknoloji,1,0,Kategori: teknoloji
+gemini-3.5-flash-lite,,1,C_ornekli,7,Üniversite sınavı başvuru tarihleri belli oldu,egitim,egitim,1,0,Kategori: eğitim
+gemini-3.5-flash-lite,,1,C_ornekli,8,Avrupa liderleri iklim zirvesinde bir araya geldi,dunya,dunya,1,0,Kategori: dünya
+gemini-3.5-flash-lite,,1,C_ornekli,9,Milli voleybol takımı Avrupa şampiyonasında finale yükseldi,spor,spor,1,0,Kategori: spor
+gemini-3.5-flash-lite,,1,C_ornekli,10,Yeni keşfedilen ötegezegen bilim dünyasını heyecanlandırdı,bilim,bilim,1,0,Kategori: bilim
