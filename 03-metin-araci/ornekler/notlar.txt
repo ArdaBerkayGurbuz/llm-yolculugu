@@ -1,0 +1,2 @@
+stack lifo. queue fifo bu. stackte push pop var
+queue enqueue dequeue. stack örnek: geri al tuşu

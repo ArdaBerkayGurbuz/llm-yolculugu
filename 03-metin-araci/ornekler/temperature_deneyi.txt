@@ -1,0 +1,18 @@
+dfa her durumda her sembol için tek geçiş var. nfa da birden fazla olabilir
+regex yıldız işareti sıfır veya daha fazla tekrar demek
+nfa epsilon geçişi olabiliyor, dfa da yok
+dfa = (Q, Σ, δ, q0, F) hoca bunu sorar dedi
+düzenli dil: regex ile yazılabilen dil
+nfa dan dfa ya çevirme -> alt küme yöntemi (subset construction)
+örnek regex: (a|b)*abb   sonu abb ile biten stringler
+dfa minimizasyonu: ayırt edilemeyen durumlar birleştirilir
+regex den nfa ya thompson yöntemi
+nfa ve dfa aynı dil sınıfını tanır!! güç farkı yok
+alt küme yönteminde n durumlu nfa -> en fazla 2^n durumlu dfa
+minimizasyondan önce ulaşılamayan durumları sil
+pumping lemma bir dilin düzenli OLMADIĞINI göstermek için
+örnek: a^n b^n düzenli değil
+dfa da tek geçiş (tekrar yazdım) . kelime F deki bir durumda biterse kabul
+regex de | veya demek
+kleene teoremi ile ilgili bir şey vardı tam yazamadım
+table filling?? minimizasyon için olabilir, bakılacak
