@@ -99,7 +99,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="gemini-3.5-flash-lite")
     ap.add_argument("--prompt", nargs="+", help="sadece bu promptları çalıştır, ör. --prompt A_kisa")
-    ap.add_argument("--tekrar", type=int, default=1)
+    ap.add_argument("--tekrar", type=int, default=1, help="kaç kez çalıştırılacak")
+    ap.add_argument("--ilk-tekrar", type=int, default=1,
+                    help="tekrar numarası buradan başlar; ör. 2 verilirse 1. çalıştırmanın sonuçları korunur")
     ap.add_argument("--sicaklik", type=float, help="temperature (verilmezse modelin varsayılanı)")
     ap.add_argument("--bekle", type=float, default=5, help="istekler arası saniye")
     ap.add_argument("--ozet", action="store_true", help="API'ye gitmeden sonuclar.csv özetini yazdır")
@@ -128,17 +130,19 @@ def main():
             if kucult(s["baslik"]) in kucult(sablon):
                 sys.exit(f"'{s['baslik']}' başlığı {ad} promptunda örnek olarak geçiyor; ölçüm bozulur.")
 
-    # Aynı model + sıcaklık + prompt için eski satırlar silinir, diğer promptların sonuçları korunur.
+    # Aynı model + sıcaklık + prompt + tekrar numarası için eski satırlar silinir, diğerleri korunur.
     sic = "" if a.sicaklik is None else str(a.sicaklik)
+    tekrarlar = range(a.ilk_tekrar, a.ilk_tekrar + a.tekrar)
     korunan = [r for r in eski_sonuclari_oku()
-               if not (r["prompt"] in promptlar and r["model"] == a.model and r.get("sicaklik", "") == sic)]
+               if not (r["prompt"] in promptlar and r["model"] == a.model and r.get("sicaklik", "") == sic
+                       and (a.ilk_tekrar == 1 or int(r["tekrar"]) in tekrarlar))]
 
     skor = {}
     with open(SONUC, "w", encoding="utf-8-sig", newline="") as f:
         yazici = csv.DictWriter(f, fieldnames=ALANLAR, restval="")
         yazici.writeheader()
         yazici.writerows(korunan)
-        for tekrar in range(1, a.tekrar + 1):
+        for tekrar in tekrarlar:
             for ad, sablon in promptlar.items():
                 for s in test:
                     cevap = sor(sablon.replace("{baslik}", s["baslik"]), a.model, anahtar, a.sicaklik)
