@@ -1,0 +1,23 @@
+﻿model,sicaklik,tekrar,prompt,id,baslik,dogru,tahmin,dogru_mu,tam_format,ham_cevap
+gemini-3.5-flash-lite,,1,B_ayrintili,1,Dolar güne yükselişle başladı,ekonomi,ekonomi,1,1,ekonomi
+gemini-3.5-flash-lite,,1,B_ayrintili,2,Milli Basketbol takımımız 10 fark ile yenildi,spor,spor,1,1,spor
+gemini-3.5-flash-lite,,1,B_ayrintili,3,Nvidia hissesinde bugün artıs gözlemlendi,ekonomi,ekonomi,1,1,ekonomi
+gemini-3.5-flash-lite,,1,B_ayrintili,4,Uzmanlardan kış aylarında bağışıklık uyarısı,saglik,saglik,1,1,sağlık
+gemini-3.5-flash-lite,,1,B_ayrintili,5,İstanbul Film Festivali için geri sayım başladı,kultur-sanat,kultur-sanat,1,1,kültür-sanat
+gemini-3.5-flash-lite,,1,B_ayrintili,6,Apple artık yeni kulaklık üretmeye başladı,teknoloji,teknoloji,1,1,teknoloji
+gemini-3.5-flash-lite,,1,B_ayrintili,7,Üniversite sınavı başvuru tarihleri belli oldu,egitim,egitim,1,1,eğitim
+gemini-3.5-flash-lite,,1,B_ayrintili,8,Avrupa liderleri iklim zirvesinde bir araya geldi,dunya,siyaset,0,1,siyaset
+gemini-3.5-flash-lite,,1,B_ayrintili,9,Milli voleybol takımı Avrupa şampiyonasında finale yükseldi,spor,spor,1,1,spor
+gemini-3.5-flash-lite,,1,B_ayrintili,10,Yeni keşfedilen ötegezegen bilim dünyasını heyecanlandırdı,bilim,bilim,1,1,bilim
+gemini-3.5-flash-lite,,1,A_kisa,1,Dolar güne yükselişle başladı,ekonomi,ekonomi,1,0,Bu haber başlığının kategorisi: **Ekonomi**
+gemini-3.5-flash-lite,,1,A_kisa,2,Milli Basketbol takımımız 10 fark ile yenildi,spor,spor,1,0,Bu haber başlığının kategorisi: **Spor**
+gemini-3.5-flash-lite,,1,A_kisa,3,Nvidia hissesinde bugün artıs gözlemlendi,ekonomi,belirsiz,0,0,"Bu haber başlığının kategorisi: **ekonomi** (veya **teknoloji** olarak da değerlendirilebilir, ancak hisse senedi piyasalarıyla ilgili olduğu için öncelikli olarak ekonomi kategorisindedir)."
+gemini-3.5-flash-lite,,1,A_kisa,4,Uzmanlardan kış aylarında bağışıklık uyarısı,saglik,saglik,1,0,Bu haber başlığının kategorisi: **Sağlık**
+gemini-3.5-flash-lite,,1,A_kisa,5,İstanbul Film Festivali için geri sayım başladı,kultur-sanat,kultur-sanat,1,0,Bu haber başlığının kategorisi: **Kültür-Sanat**
+gemini-3.5-flash-lite,,1,A_kisa,6,Apple artık yeni kulaklık üretmeye başladı,teknoloji,teknoloji,1,0,Bu haber başlığının kategorisi: **Teknoloji**
+gemini-3.5-flash-lite,,1,A_kisa,7,Üniversite sınavı başvuru tarihleri belli oldu,egitim,egitim,1,0,Bu haber başlığının kategorisi: **Eğitim**
+gemini-3.5-flash-lite,,1,A_kisa,8,Avrupa liderleri iklim zirvesinde bir araya geldi,dunya,belirsiz,0,0,"Bu haber başlığının kategorisi: **Siyaset** (veya geniş bir sınıflandırmada **Dünya/Siyaset** olarak da değerlendirilebilir). 
+
+İklim krizi bir çevre ve bilim konusu gibi görünse de, liderlerin zirvede bir araya gelmesi diplomatik ve siyasi bir gelişme olduğu için **siyaset** kategorisine girer."
+gemini-3.5-flash-lite,,1,A_kisa,9,Milli voleybol takımı Avrupa şampiyonasında finale yükseldi,spor,spor,1,0,Bu haber başlığının kategorisi: **Spor**
+gemini-3.5-flash-lite,,1,A_kisa,10,Yeni keşfedilen ötegezegen bilim dünyasını heyecanlandırdı,bilim,belirsiz,0,0,"Bu haber başlığının kategorisi: **Bilim** (veya **Teknoloji** de olabilir, ancak ""bilim dünyası"" ve ""ötegezegen"" vurgusundan ötürü en uygun kategori **Bilim**dir)."
