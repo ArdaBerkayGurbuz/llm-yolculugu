@@ -20,6 +20,8 @@ Sonuç, girdinin yanına `notlar_duzenli.md` adıyla yazılır.
 
 Girdi UTF-8 `.txt` veya `.md` olmalı. Boş dosyada ve 30.000 karakterden uzun metinde araç modele istek atmadan hata verir.
 
+`ornekler/` klasöründe 5 ders notu (`dersN.txt`) ve araçtan çıkan düzenli halleri (`dersN_flash.md`, `-o` ile bu adla kaydedildi, `gemini-3-flash-preview`) var.
+
 ## Örnek 1
 
 Girdi:
@@ -72,7 +74,10 @@ Amaç: Tutarlı, tekrarsız ve bakımı kolay ilişkisel tablolar tasarlamak.
 ```markdown
 ## Veritabanı - Normalizasyon Kuralları (1NF -> 2NF -> 3NF)
 - Amaç: Tutarlı, tekrarsız ve bakımı kolay ilişkisel tablolar tasarlamak.
-- Veri tekrarını (redundancy) azaltmak ve şu 3 anomaliyi önlemek için yapılır:
+
+## Normalizasyon Neden Yapılır?
+- Veri tekrarını (redundancy) azaltmak.
+- Şu 3 anomaliyi önlemek için:
     - Ekleme anomalisi (Insertion)
     - Güncelleme anomalisi (Update)
     - Silme anomalisi (Deletion)
@@ -84,19 +89,21 @@ Amaç: Tutarlı, tekrarsız ve bakımı kolay ilişkisel tablolar tasarlamak.
 ## 2NF (İkinci Normal Form)
 - Tablo 1NF olmalıdır.
 - Kısmi bağımlılık (Partial Dependency) olmamalıdır.
-- Bileşik anahtar (Composite Key) varsa, anahtar olmayan her sütun anahtarın sadece bir parçasına değil, tamamına bağlı olmalıdır.
+- Yani bileşik anahtar (Composite Key) varsa, anahtar olmayan her sütun anahtarın sadece bir parçasına değil, tamamına bağlı olmalıdır.
 
 ## 3NF (Üçüncü Normal Form)
 - Tablo 2NF olmalıdır.
 - Geçişli bağımlılık (Transitive Dependency) olmamalıdır.
-- Örnek: `OgrenciID -> BolumID -> BolumAdi`
-- BolumAdi birincil anahtara dolaylı bağlıdır.
+- Örnek: OgrenciID -> BolumID -> BolumAdi
+- Burada BolumAdi birincil anahtara dolaylı bağlıdır.
 - Çözüm: Bölümleri ayrı tabloya al.
 ```
 
 ## Temperature deneyi
 
 `gemini-3.1-flash-lite` ile `ornekler/temperature_deneyi.txt` üzerinde yapıldı.
+
+Kayıtlı çıktılar: `ornekler/temperature_t0.md`, `temperature_t0.5.md`, `temperature_t1_a.md` ve `temperature_t1_b.md` (t=1 iki kez). Bunlar 2. turdaki prompt değişikliklerinden önceki promptla yeniden üretildi; bu kayıtta t=0 ile t=0.5 arasında da başlık sırası ve başlık adları farklı çıktı.
 
 0 ile 0.5 arasında belirgin bir fark görmedim. 1'de ise belirgin fark vardı: model daha fazla detay ekledi. t=1'i iki kez çalıştırdığımda çıktılar biraz farklıydı; detay ekleme, düzenleme ve çıkarma yapmıştı.
 

@@ -4,6 +4,8 @@ Kurallar:
 - Yalnızca notlarda yazan bilgiyi kullan. Tanım, açıklama, örnek, kısaltma açılımı veya Türkçe karşılık ekleme; konuyu bilsen bile. Bu, başlıklar için de geçerli.
 - Bir terim notta açıklamasız geçiyorsa çıktıda da açıklamasız kalsın.
 - Hiçbir bilgiyi silme. Bu bir özet değil; yalnızca tekrarları birleştir.
+- Notlardaki başlıkları kısaltma: ders adı da dahil, başlığı notta yazdığı gibi kullan (ör. "Veri Yapıları - BST").
+- Notta "Önemli", "Dikkat" gibi bir vurgu etiketi varsa düşürme; ilgili maddeyi **Önemli:** gibi kalın etiketle başlat.
 - Yarım, çelişkili veya anlaşılmayan yerleri tahmin etme. En sona "## Kontrol et" başlığı açıp oraya yaz. Böyle bir yer yoksa bu başlığı açma.
 - Bir şeyi eksik diye yazmadan önce notun tamamında ara; cevabı başka bir satırda olabilir.
 - Yanlış görünen bir ifadeyi düzeltme; olduğu gibi bırak ve "## Kontrol et" altında belirt.
